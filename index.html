@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shifumi : le pierre-feuille-ciseaux contre l'ordinateur. Un clic, une manche, un score. Projet de début de formation en HTML, CSS et JavaScript."
+    />
+    <title>Shifumi — Pierre, papier, ciseaux</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="kicker">Toi contre l'ordinateur · un clic, une manche</p>
+      <h1>SHIFUMI<span>.</span></h1>
+      <p class="tagline">Pierre. Papier. Ciseaux.</p>
+    </header>
+
+    <main>
+      <section class="board" aria-label="Duel en cours">
+        <div class="panel panel-you">
+          <p class="panel-label">Toi</p>
+          <div class="panel-sign" id="signe-toi">?</div>
+          <p class="panel-name" id="nom-toi">—</p>
+        </div>
+
+        <p class="vs" aria-hidden="true">VS</p>
+
+        <div class="panel panel-cpu">
+          <p class="panel-label">Ordinateur</p>
+          <div class="panel-sign" id="signe-ordi">?</div>
+          <p class="panel-name" id="nom-ordi">—</p>
+        </div>
+      </section>
+
+      <p class="result" id="resultat" aria-live="polite">Choisis un signe.</p>
+
+      <section class="score" aria-label="Score">
+        <div class="score-cell">
+          <span class="score-label">Toi</span>
+          <strong id="score-toi">0</strong>
+        </div>
+        <div class="score-cell">
+          <span class="score-label">Égalités</span>
+          <strong id="score-egalites">0</strong>
+        </div>
+        <div class="score-cell">
+          <span class="score-label">Ordinateur</span>
+          <strong id="score-ordi">0</strong>
+        </div>
+      </section>
+
+      <section class="choices" aria-label="Choisis ton signe">
+        <button type="button" class="choice" data-choix="pierre">
+          <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <path d="M9 43C6 31 15 16 32 14c15-2 25 8 24 22-1 12-13 16-27 16-10 0-18-1-20-9Z" />
+            <path d="M21 31l8-8M35 23l8 5M32 51l3-11" />
+          </svg>
+          <span>Pierre</span>
+        </button>
+        <button type="button" class="choice" data-choix="papier">
+          <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <path d="M16 9h24l9 9v37H16Z" />
+            <path d="M40 9v9h9" />
+            <path d="M23 31h19M23 39h19M23 47h12" />
+          </svg>
+          <span>Papier</span>
+        </button>
+        <button type="button" class="choice" data-choix="ciseaux">
+          <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <circle cx="17" cy="46" r="8" />
+            <circle cx="17" cy="18" r="8" />
+            <path d="M23 42l33-32M23 22l33 32" />
+          </svg>
+          <span>Ciseaux</span>
+        </button>
+      </section>
+
+      <button type="button" class="reset" id="rejouer">Rejouer</button>
+    </main>
+
+    <footer>
+      <p>Projet de début de formation · HTML, CSS et JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
