@@ -34,7 +34,7 @@ Le bouton **Rejouer** remet le score et le plateau à zéro.
 
 ```
 index.html   # la page : le plateau, le score et les trois boutons
-style.css    # la mise en forme (papier, encre, rouge vermillon)
+style.css    # la mise en forme simple, sans police externe
 script.js    # le hasard, les règles, le score et les clics
 apercu.png   # capture d'écran de la page
 ```

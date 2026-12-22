@@ -7,36 +7,35 @@
       name="description"
       content="Shifumi : le pierre-feuille-ciseaux contre l'ordinateur. Un clic, une manche, un score. Projet de début de formation en HTML, CSS et JavaScript."
     />
-    <title>Shifumi — Pierre, papier, ciseaux</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&display=swap"
-    />
+    <meta name="theme-color" content="#101319" />
+    <title>Shifumi : pierre, papier, ciseaux</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="masthead">
-      <p class="kicker">Toi contre l'ordinateur · un clic, une manche</p>
-      <h1>SHIFUMI<span>.</span></h1>
-      <p class="tagline">Pierre. Papier. Ciseaux.</p>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <span class="brand">Shifumi</span>
+        <span class="topbar-note">HTML / CSS / JavaScript</span>
+      </div>
     </header>
 
-    <main>
-      <section class="board" aria-label="Duel en cours">
-        <div class="panel panel-you">
-          <p class="panel-label">Toi</p>
-          <div class="panel-sign" id="signe-toi">?</div>
-          <p class="panel-name" id="nom-toi">—</p>
+    <main class="page">
+      <div class="intro">
+        <h1>Pierre, papier, ciseaux</h1>
+        <p>Choisis un signe. L'ordinateur tire le sien au hasard et le score se met à jour.</p>
+      </div>
+
+      <section class="board" aria-label="Manche en cours">
+        <div class="player">
+          <p class="player-label">Toi</p>
+          <div class="player-sign" id="signe-toi">?</div>
+          <p class="player-name" id="nom-toi">—</p>
         </div>
 
-        <p class="vs" aria-hidden="true">VS</p>
-
-        <div class="panel panel-cpu">
-          <p class="panel-label">Ordinateur</p>
-          <div class="panel-sign" id="signe-ordi">?</div>
-          <p class="panel-name" id="nom-ordi">—</p>
+        <div class="player">
+          <p class="player-label">Ordinateur</p>
+          <div class="player-sign" id="signe-ordi">?</div>
+          <p class="player-name" id="nom-ordi">—</p>
         </div>
       </section>
 
@@ -83,10 +82,12 @@
         </button>
       </section>
 
-      <button type="button" class="reset" id="rejouer">Rejouer</button>
+      <div class="actions">
+        <button type="button" class="reset" id="rejouer">Rejouer</button>
+      </div>
     </main>
 
-    <footer>
+    <footer class="footer">
       <p>Projet de début de formation · HTML, CSS et JavaScript</p>
     </footer>
 
